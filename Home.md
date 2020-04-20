@@ -1,3 +1,5 @@
+Willkommen im Wiki der Verona Interfaces!
+
 Diese Seiten entstehen schrittweise und sollen Interessierte dabei unterstützen, das allgemeine Konzept der Schnittstellendefinitionen zu verstehen und Anregungen zu erhalten, wie eigene Web-Anwendungen von den Schnittstellen profitieren könnten.
 
 Das IQB bietet zur Einführung folgende Video-Präsentationen an (jeweils Link zu HU-Box):
