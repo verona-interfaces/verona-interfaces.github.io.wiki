@@ -11,4 +11,4 @@ Die in diesen Präsentationen verwendeten PowerPoint-Folien sind [hier](https://
 
 # Weitere Seiten
 
-* [IQB-Grundsätze zur Player-Programmierung](IQB-Grundsätze zur Player-Programmierung)
+* [IQB-Grundsätze zur Player-Programmierung](IQB-Grundsätze-zur-Player-Programmierung)
