@@ -8,3 +8,7 @@ Das IQB bietet zur Einführung folgende Video-Präsentationen an (jeweils Link z
 * [Verona-Interfaces: 3. Player - API](https://box.hu-berlin.de/f/6c71fcdb9d7944d69dec/)
 
 Die in diesen Präsentationen verwendeten PowerPoint-Folien sind [hier](https://github.com/verona-interfaces/introduction/tree/master/docs) zu finden.
+
+# Weitere Seiten
+
+* [IQB-Grundsätze zur PLayer-Programmierung](player-dev-policies)
