@@ -1,4 +1,4 @@
-![online assessment applications specs: Startseite Wiki](https://github.com/verona-interfaces/verona-interfaces.github.io/assets/logo_verona_small.png) 
+![online assessment applications specs: Startseite Wiki](https://github.com/verona-interfaces/verona-interfaces.github.io/blob/master/assets/logo_verona_small.png) 
 
 In Deutschland gibt es für internationale (z. B. PISA) und einheitliche nationale 
 Erhebungen (z. B. Bildungstrend) jeweils zentrale Einrichtungen oder Firmen zur 
